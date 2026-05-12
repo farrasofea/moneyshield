@@ -1,0 +1,983 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F8FAFC;
+    color: #333333;
+
+    font-family: 'Poppins', sans-serif;
+
+    overflow-x: hidden;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+
+header{
+    background-color: #4DA8DA;
+    padding: 15px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* NAV */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO SECTION */
+
+.logo-section{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    animation: fadeInLeft 1s ease;
+}
+
+.logo-section img{
+    width: 55px;
+    transition: 0.3s;
+}
+
+.logo-section img:hover{
+    transform: rotate(5deg) scale(1.05);
+}
+
+.logo-section h1{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* SEARCH BAR */
+
+.search-bar input{
+    width: 250px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+.search-bar input:focus{
+    width: 280px;
+    box-shadow: 0 0 10px rgba(255,255,255,0.8);
+}
+
+/* MENU */
+
+.menu{
+
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* MENU LINKS */
+
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+/* HOVER */
+
+.menu a:hover{
+    color: #1E3A5F;
+    transform: translateY(-2px);
+}
+
+/* ACTIVE PAGE */
+
+.menu .active{
+    color: #1E3A5F;
+    font-weight: 700;
+    border-bottom: 3px solid white;
+}
+
+
+.hero{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 80px;
+    animation: fadeUp 1.2s ease;
+}
+
+/* HERO IMAGE */
+
+.hero-image img{
+    width: 360px;
+    animation: floating 3s ease-in-out infinite;
+}
+
+/* HERO TEXT */
+
+.hero-text h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 65px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #333333;
+    animation: fadeInRight 1s ease;
+}
+
+.hero-text p{
+    margin-top: 18px;
+    font-size: 18px;
+    animation: fadeInRight 1.3s ease;
+}
+
+/* BUTTON */
+
+.hero-text button{
+    margin-top: 30px;
+    background-color: #2E8B57;
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: fadeInRight 1.5s ease;
+}
+
+.hero-text button:hover{
+    background-color: #1E3A5F;
+    transform: scale(1.05);
+}
+
+.hero-text a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.hero-text a:hover{
+    color: #1E3A5F;
+    transform: translateY(-2px);
+}
+
+/* RISK SECTION */
+
+.risk-section{
+    background-color: #4DA8DA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    margin: 50px 60px;
+    padding: 60px;
+    border-radius: 40px;
+    animation: fadeUp 1s ease;
+}
+
+/* TEXT */
+
+.risk-text{
+    width: 55%;
+}
+
+.risk-text h2{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.risk-text p{
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* IMAGE */
+
+.risk-image img{
+    width: 320px;
+    border-radius: 30px;
+    transition: 0.4s;
+}
+
+.risk-image img:hover{
+    transform: scale(1.03);
+}
+
+/* YOUNG ADULT SECTION */
+
+.young-adult-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 80px;
+    animation: fadeUp 1s ease;
+}
+
+/* IMAGE */
+
+.young-image img{
+    width: 320px;
+    border-radius: 30px;
+    transition: 0.4s;
+}
+
+.young-image img:hover{
+    transform: scale(1.03);
+}
+
+/* TEXT */
+
+.young-text{
+    width: 55%;
+}
+
+.young-text h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.young-text p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* STATISTICS SECTION */
+
+.statistics{
+    padding: 80px;
+    text-align: center;
+}
+
+/* TITLE */
+
+.statistics h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 42px;
+    color: #1E3A5F;
+    margin-bottom: 50px;
+}
+
+/* CONTAINER */
+
+.stats-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+
+.card{
+    background-color: white;
+    width: 300px;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* CARD TITLE */
+
+.card h3{
+    color: #2E8B57;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* CARD TEXT */
+
+.card p{
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* INFOGRAPHIC SECTION */
+
+.infographic-section{
+    text-align: center;
+    padding: 50px;
+    animation: fadeUp 1s ease;
+}
+
+/* IMAGE */
+
+.infographic-section img{
+    width: 500px;
+    border: 5px solid #4DA8DA;
+    transition: 0.4s;
+}
+.infographic-section img:hover{
+    transform: scale(1.02);
+}
+
+/* CAPTION */
+
+.caption{
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* FOOTER*/
+
+footer{
+    background-color: #1E3A5F;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+footer p{
+    margin: 5px 0;
+}
+
+/* ANIMATIONS */
+
+/* FLOATING */
+
+@keyframes floating{
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-12px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+/* FADE UP */
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FADE LEFT */
+
+@keyframes fadeInLeft{
+    from{
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* FADE RIGHT */
+
+@keyframes fadeInRight{
+    from{
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* PAGE TITLE */
+
+.page-title{
+    text-align: center;
+    padding-top: 50px;
+}
+
+.page-title h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 70px;
+    font-weight: 800;
+    color: #333333;
+    animation: fadeUp 1s ease;
+}
+
+/* RISK CARDS SECTION */
+
+.risk-cards-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 50px 80px;
+}
+
+/* RISK CARD */
+
+.risk-card{
+    background-color: #666666;
+    width: 290px;
+    height: 170px;
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.4s;
+    animation: fadeUp 1s ease;
+}
+
+.risk-card:hover{
+    transform: translateY(-10px) scale(1.03);
+    background-color: #1E3A5F;
+}
+
+/* ICON */
+
+.risk-card img{
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+/* TITLE */
+
+.risk-card h2{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* TEXT */
+
+.risk-card p{
+    color: white;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+/* AFFECTED SECTION */
+
+.affected-section{
+    background-color: #1E3A5F;
+    color: white;
+    padding: 70px;
+}
+
+/* TITLE */
+
+.affected-section h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+/* TEXT */
+
+.affected-section p{
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* BOX CONTAINER */
+
+.affected-cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* BOX */
+
+.affected-box{
+    background-color: white;
+    color: #333333;
+    width: 300px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.4s;
+}
+
+.affected-box:hover{
+    transform: scale(1.05);
+    background-color: #4DA8DA;
+    color: white;
+}
+
+/* AWARENESS SECTION */
+
+.awareness-section{
+    background-color: #1E3A5F;
+    color: white;
+    padding: 0 70px 70px 70px;
+}
+
+/* TITLE */
+
+.awareness-section h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+/* TEXT */
+
+.awareness-section p{
+    width: 85%;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* BUTTON */
+
+.awareness-section button{
+    background-color: #4DA8DA;
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.awareness-section button:hover{
+    background-color: #2E8B57;
+    transform: scale(1.05);
+}
+
+/* PROTECTION */
+
+.protection-intro{
+    padding: 50px 60px;
+    animation: fadeUp 1s ease;
+}
+
+/* TITLE */
+
+.protection-intro h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 70px;
+    font-weight: 800;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* TEXT */
+
+.protection-intro p{
+    width: 85%;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* GREEN STRATEGY SECTION */
+
+.strategy-green{
+    background-color: #2E8B57;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    padding: 70px;
+    animation: fadeUp 1s ease;
+}
+
+/* WHITE STRATEGY SECTION */
+
+.strategy-white{
+    background-color: #F8FAFC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    padding: 70px;
+    animation: fadeUp 1s ease;
+}
+
+/* STRATEGY IMAGE */
+
+.strategy-image img{
+    width: 320px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 30px;
+    transition: 0.4s;
+}
+
+.strategy-image img:hover{
+    transform: scale(1.03);
+}
+
+/* STRATEGY TEXT */
+
+.strategy-text{
+    width: 50%;
+}
+
+/* TITLE */
+
+.strategy-text h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+/* SUBTITLE */
+
+.strategy-text h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+/* PARAGRAPH */
+
+.strategy-text p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* WHITE TEXT */
+
+.white-text{
+    color: white;
+}
+
+/* DARK TEXT */
+
+.dark-text{
+    color: #333333;
+}
+
+/* QUOTE SECTION*/
+.quote-section{
+    text-align: center;
+    padding: 60px;
+}
+
+/* TEXT */
+
+.quote-section p{
+    font-size: 22px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* SCAM AWARENESS PAGE */
+
+/* WARNING BANNER */
+
+.warning-banner{
+    background-color: red;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* TITLE */
+
+.warning-banner h1{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 90px;
+    font-weight: 800;
+    animation: fadeUp 1s ease;
+}
+
+/* MAIN SECTION */
+
+.scam-section{
+    background-color: #F8FAFC;
+    padding: 80px;
+    animation: fadeUp 1s ease;
+}
+
+/* FLEX CONTAINER */
+
+.scam-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+/* LEFT TEXT AREA */
+
+.scam-text{
+    width: 55%;
+}
+
+/* TITLE */
+
+.scam-text h2{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 55px;
+    font-weight: 800;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAPH */
+
+.scam-text p{
+    font-size: 20px;
+    line-height: 1.8;
+    color: #333333;
+    margin-bottom: 35px;
+    width: 90%;
+}
+
+/* BOX CONTAINER */
+
+.scam-box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* BOX */
+
+.scam-box{
+    background-color: #4DA8DA;
+    color: white;
+    width: 300px;
+    padding: 28px 20px;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 500;
+    transition: 0.4s;
+}
+
+/* HOVER */
+
+.scam-box:hover{
+    background-color: #2E8B57;
+    transform: translateY(-8px) scale(1.03);
+}
+
+/* CENTER BOX */
+
+.center-box{
+    margin: 0 auto;
+}
+
+/* IMAGE */
+
+.scam-image img{
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* HOVER */
+
+.scam-image img:hover{
+    transform: scale(1.03);
+}
+
+/* CONTACT SECTION */
+
+.contact-section{
+    position: relative;
+
+    background-image: url('moneybg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 70px 20px;
+}
+
+/* OVERLAY */
+
+.contact-section::before{
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(255,255,255,0.5);
+}
+
+/* FORM ABOVE OVERLAY */
+
+.contact-form-box{
+    position: relative;
+    z-index: 1;
+}
+/* FORM BOX */
+
+.contact-form-box{
+    background-color: #1E3A5F;
+    width: 520px;
+    padding: 45px;
+    border-radius: 35px;
+    animation: fadeUp 1s ease;
+}
+
+/* TITLE */
+
+.contact-form-box h1{
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 70px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+/* FORM */
+
+.contact-form-box form{
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABEL */
+
+.contact-form-box label{
+    color: white;
+    font-size: 22px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+/* INPUT */
+
+.contact-form-box input{
+    background-color: #F8FAFC;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    padding: 18px 20px;
+    font-size: 18px;
+    margin-bottom: 18px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* TEXTAREA */
+
+.contact-form-box textarea{
+    background-color: #F8FAFC;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    padding: 20px;
+    height: 180px;
+    resize: none;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BUTTON */
+
+.contact-form-box button{
+    background-color: #4DA8DA;
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 16px;
+    width: 220px;
+    margin: 0 auto;
+    font-size: 22px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HOVER */
+
+.contact-form-box button:hover{
+    background-color: #2E8B57;
+    transform: scale(1.05);
+}
+
+/* RESOURCE SECTION */
+
+.resource-section{
+    background-color: #F8FAFC;
+
+    padding: 35px 40px;
+}
+
+/* TEXT */
+
+.resource-section p{
+    font-size: 20px;
+    font-weight: 500;
+
+    color: #333333;
+
+    margin-bottom: 10px;
+}
+
+/* LIST */
+
+.resource-section ul{
+    list-style: none;
+}
+
+/* LIST ITEM */
+
+.resource-section li{
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    color: #333333;
+}
